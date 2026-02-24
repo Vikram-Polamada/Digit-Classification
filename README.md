@@ -35,6 +35,3 @@ The model learns to recognize handwritten digits with high accuracy.
 - Output layer with 10 neurons
 - Softmax / Cross-Entropy Loss
 - Optimizer: Adam / SGD (based on implementation)
-
-
-## 📁 Project Structure
